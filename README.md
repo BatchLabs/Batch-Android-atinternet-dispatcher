@@ -2,6 +2,9 @@
 [![Github Action](https://github.com/BatchLabs/Batch-Android-atinternet-dispatcher/workflows/Android%20CI/badge.svg)](https://github.com/BatchLabs/Batch-Android-atinternet-dispatcher/actions?query=workflow%3A%22Android+CI%22)
 [![SonarCloud Coverage](https://sonarcloud.io/api/project_badges/measure?project=BatchLabs_Batch-Android-atinternet-dispatcher&metric=coverage)](https://sonarcloud.io/dashboard?id=BatchLabs_Batch-Android-atinternet-dispatcher)
 
+> [!WARNING]
+> This dispatcher is deprecated in favor of the [Piano dispatcher](https://github.com/BatchLabs/Batch-Android-piano-dispatcher).
+
 Batch.com Android AT Internet Dispatcher
 ==================
 
